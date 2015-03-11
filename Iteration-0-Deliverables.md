@@ -17,17 +17,12 @@ Wardah Riaz: 2016-10-0146
 ## Project:   Course Management System 
 As per instructions we have describes the report in the following way:
 
-1.	Our Client
-
-2.	The Problem
-
-3.	Scenarios
-
-4.	LowFi Sketches
-
-5.      Entry Interview
-
-6.	Set Expectations
+1. Our Client
+2. The Problem
+3. Scenarios
+4. LowFi Sketches
+5. Entry Interview
+6. Set Expectations
 
 ## Our Client:
 Rolustech, is a software company that does custom web applications development, start-up software development, Mobile optimized website development, Responsive website development. They have developed numerous Web and Mobile applications related to SugarCRM. They are the official SugarCRM partners with the one of the largest development teams in the world. They have worked on a variety of Mobile App categories including Utility, Photography, Finance, Social Networking, Business Apps, News and Navigation.
@@ -45,120 +40,134 @@ At the start of every sprint, the team sits together and picks stories based on 
 Before meeting our client at Rolustech, we prepared multiple 3x5 chits that were used to gain insight about our customer segment. Moreover we also formulated scenarios of our own to test how a general user would utilize the software and also what he/she expects to achieve from certain features.
 The format of our user story chits is given below:
 
-Story Number |
-	
-As A         | Actor/Persona
-------------------------------------------
-I Want       | Action that should be performed
------------------------------------------
-So That      | What is the expected benefit
------------------------------------------
-Wireframe    | You can add a wireframe for your story card here
-
-Criteria     | You can provide success and failure criteria here, if you decide to do card based story boards, this appears on the back of the card and can derive the test cases for this feature
------------------------------------------------------------------------------------------------------------------
-Priority     | This is the priority for this feature
-------------------------------------------------------------------------------------------------
-Story Points | This is the estimate normally in Fibonacci size for this feature>
--------------------------------------------------------------------------------------------------
+|Story Number |  |
+---------------------
+|As A|Actor/Persona|
+|I Want|Action that should be performed|
+|So That| What is the expected benefit|
+|Wireframe| You can add a wireframe for your story card here|
+|Criteria|You can provide success and failure criteria here, if you decide to do card based story boards, this appears on the back of the card and can derive the test cases for this feature|
+|Priority| This is the priority for this feature|
+|Story Points|This is the estimate normally in Fibonacci size for this feature|
 
 After the meeting, we were able to gather 7 user stories. These basic features will be our primary goal to be achieve in building the software.
 
-###  Student Registration
+**Student Registration**
+
 Story #	001
-As A	Student
-I Want	To Register
-So That	I can access restricted areas
-Success Criteria
-•	Username should be unique
-•	User email address must be unique
-•	Password should be confirmed by having the user re-enter it
-•	Password must be at least 8 characters long
-•	Username & password should not contain escape characters
 
-### Faculty Registration
+>As A:	Student
+
+>I Want: To Register
+
+> So That:	I can access restricted areas
+
+>Success Criteria:
+> * Username should be unique
+> * User email address must be unique
+> * Password should be confirmed by having the user re-enter it
+> * Password must be at least 8 characters long
+> * Username & password should not contain escape characters
+
+**Faculty Registration**
+
 Story #	002
-As A	Faculty Member
-I Want	To Register
-So That	I can manage recourses for my class
-Success Criteria
-•	Username should be unique
-•	User email address must be unique
-•	User should provide code provided by University
-•	Password should be confirmed by having the user re-enter it
-•	Password must be at least 8 characters long
-•	Username & password should not contain escape characters
 
-## User Login
+>As A:	Faculty Member
+
+> I Want: To Register
+
+> So That: I can manage resources for my class
+
+> Success Criteria:
+> * Username should be unique
+> * User email address must be unique
+> * User should provide code provided by University
+> * Password should be confirmed by having the user re-enter it
+> * Password must be at least 8 characters long
+> * Username & password should not contain escape characters
+
+**User Login**
+
 Story #	003
-As A	Student
-I Want	Login
-So That	I can access the restricted areas
-Success Criteria
-•	Username & password should not contain escape characters
-•	After successful login user is redirected to User’s Home Page
-Failure Criteria
-•	On Login Failure, user must be informed of invalid credentials
 
-Add a Course
+>As A:	Student
+
+>I Want: Login
+
+>So That:I can access the restricted areas
+
+>Success Criteria:
+>* Username & password should not contain escape characters
+>* After successful login user is redirected to User’s Home Page
+
+>Failure Criteria:
+>* On Login Failure, user must be informed of invalid credentials
+
+**Add a Course**
+
 Story #	004
-As A	Faculty Member
-I Want	Add a course
-So That	I can consolidate resources for the course
-Success Criteria
-•	A new course is added to the Faculty Member’s Department & University hierarchy.
-•	A blank resource area is created for the course.
-•	A Blank forum is created for the course.
 
-Add Course Material
+>As A:	Faculty Member
+
+>I Want:Add a course
+
+>So That: I can consolidate resources for the course
+
+>Success Criteria:
+>* A new course is added to the Faculty Member’s Department & University hierarchy.
+>* A blank resource area is created for the course.
+>* A Blank forum is created for the course.
+
+**Add Course Material**
 
 Story #	005
 
-As A	Faculty Member
+>As A:	Faculty Member
 
-I Want	Add material for course
+>I Want: Add material for course
 
-So That	Students can access the material
+>So That: Students can access the material
 
-Success Criteria
-•	A new course material is added for the course.
-•	Users can view and access the course material
+>Success Criteria:
+>* A new course material is added for the course.
+>* Users can view and access the course material
 
-Additional Criteria
-•	If the faculty member responsible for multiple courses, he must specify the course for this material
+>Additional Criteria:
+>* If the faculty member responsible for multiple courses, he must specify the course for this material
 	
-Add a Topic in Course Forum
+**Add a Topic in Course Forum**
 
 Story #	006
 
-As A	Faculty Member
+>As A:	Faculty Member
 
-I Want	Add a discussion topic in course forum
+>I Want:	Add a discussion topic in course forum
 
-So That	So that students can discuss the topic
+>So That: So that students can discuss the topic
 
-Success Criteria
-•	A new thread is created in the course forum.
-•	Faculty member must specify the topic of discussion.
-•	Only registered and currently login users can view and access the forum topic.
+>Success Criteria:
+>* A new thread is created in the course forum.
+>* Faculty member must specify the topic of discussion.
+>* Only registered and currently login users can view and access the forum topic.
 
-Additional Criteria
-•	If the faculty member responsible for multiple courses, he must specify the course for this forum topic.
+>Additional Criteria:
+>* If the faculty member responsible for multiple courses, he must specify the course for this forum topic.
 
-Participate in Discussion topic
+**Participate in Discussion topic**
 
 Story #	007
 
-As A	Logged in User (Faculty or Student)
+>As A:	Logged in User (Faculty or Student)
 
-I Want	Participate in a discussion topic in course forum
+>I Want: Participate in a discussion topic in course forum
 
-So That	My point of view or problem is heard
+>So That: My point of view or problem is heard
 
-Success Criteria
-•	A new reply is added to the thread.
-•	User must be currently logged in to the system.
-•	Any one visiting the forum thread should be able to see this post
+>Success Criteria:
+>* A new reply is added to the thread.
+>* User must be currently logged in to the system.
+>* Any one visiting the forum thread should be able to see this post
 
 ## Low-Fi Sketches:
 
