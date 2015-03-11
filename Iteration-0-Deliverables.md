@@ -178,9 +178,9 @@ Story #	007
 
 ## Low-Fi Sketches:
 
-![First](https://drive.google.com/file/d/0B13odWYxpWwIdWR4c29WRnpXT3c/view?usp=sharing)
+[Student Perspective](https://drive.google.com/file/d/0B13odWYxpWwIdWR4c29WRnpXT3c/view?usp=sharing)
 
-![Second](https://drive.google.com/file/d/0B13odWYxpWwIcmM2MjcxUGJhODQ/view?usp=sharing)
+[Instructor Perspective](https://drive.google.com/file/d/0B13odWYxpWwIcmM2MjcxUGJhODQ/view?usp=sharing)
 
 ## Entry Interview: 
 
