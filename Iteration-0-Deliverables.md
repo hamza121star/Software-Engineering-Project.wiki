@@ -2,7 +2,7 @@ Welcome to the Software-Engineering-Project wiki!
 
 Project Assignment 2
 
-Group 11:
+## Group 11:
 Hamza Mahmood: 2016-10-0039
 Palwisha Naseer: 2016-10-0076
 Ramsha Khalil Rao: 2016-10-0138
@@ -10,7 +10,7 @@ Raza Hussain: 2016-10-0251
 Wardah Riaz: 2016-10-0146
 (Alphabetical Wise)
 
-Project:   Course Management System 
+## Project:   Course Management System 
 As per instructions we have describes the report in the following way:
 1.	Our Client
 2.	The Problem
@@ -19,23 +19,23 @@ As per instructions we have describes the report in the following way:
 5.      Entry Interview link
 6.	Set Expectations
 
-Our Client:
+## Our Client:
 Rolustech, is a software company that does custom web applications development, start-up software development, Mobile optimized website development, Responsive website development. They have developed numerous Web and Mobile applications related to SugarCRM. They are the official SugarCRM partners with the one of the largest development teams in the world. They have worked on a variety of Mobile App categories including Utility, Photography, Finance, Social Networking, Business Apps, News and Navigation.
 
 
-The Problem:
+## The Problem:
 From the interview we conducted, our client laid out the problem at hand and described it in the following way:
 
 “We want you to create a Course Management System for us that we can launch or sell further. We want a website that is a viable solution through the provision of a user friendly web/mobile application to assist both students and faculty in course discussions, evaluations and resource sharing.”
 
-Scenarios:
+## Scenarios:
 General User Story Format
 
 At the start of every sprint, the team sits together and picks stories based on the priority and availability and estimates them in a collaborative effort. 
 Before meeting our client at Rolustech, we prepared multiple 3x5 chits that were used to gain insight about our customer segment. Moreover we also formulated scenarios of our own to test how a general user would utilize the software and also what he/she expects to achieve from certain features.
 The format of our user story chits is given below:
 
-Story #	
+## Story #	
 As A	<Actor/Persona>
 I Want	<Action that should be performed>
 So That	<What is the expected benefit>
@@ -48,7 +48,7 @@ Story Points	This is the estimate normally in Fibonacci size for this feature
 
 After the meeting, we were able to gather 7 user stories. These basic features will be our primary goal to be achieve in building the software.
 
-Student Registration
+### Student Registration
 Story #	001
 As A	Student
 I Want	To Register
@@ -60,7 +60,7 @@ Success Criteria
 •	Password must be at least 8 characters long
 •	Username & password should not contain escape characters
 
-Faculty Registration
+### Faculty Registration
 Story #	002
 As A	Faculty Member
 I Want	To Register
@@ -73,7 +73,7 @@ Success Criteria
 •	Password must be at least 8 characters long
 •	Username & password should not contain escape characters
 
-User Login
+### User Login
 Story #	003
 As A	Student
 I Want	Login
@@ -84,7 +84,7 @@ Success Criteria
 Failure Criteria
 •	On Login Failure, user must be informed of invalid credentials
 
-Add a Course
+### Add a Course
 Story #	004
 As A	Faculty Member
 I Want	Add a course
@@ -94,7 +94,7 @@ Success Criteria
 •	A blank resource area is created for the course.
 •	A Blank forum is created for the course.
 
-Add Course Material
+### Add Course Material
 Story #	005
 As A	Faculty Member
 I Want	Add material for course
@@ -105,7 +105,7 @@ Success Criteria
 Additional Criteria
 •	If the faculty member responsible for multiple courses, he must specify the course for this material
 	
-Add a Topic in Course Forum
+### Add a Topic in Course Forum
 Story #	006
 As A	Faculty Member
 I Want	Add a discussion topic in course forum
@@ -117,7 +117,7 @@ Success Criteria
 Additional Criteria
 •	If the faculty member responsible for multiple courses, he must specify the course for this forum topic.
 
-Participate in Discussion topic
+### Participate in Discussion topic
 Story #	007
 As A	Logged in User (Faculty or Student)
 I Want	Participate in a discussion topic in course forum
@@ -127,16 +127,16 @@ Success Criteria
 •	User must be currently logged in to the system.
 •	Any one visiting the forum thread should be able to see this post
 
-Low-Fi Sketches:
+## Low-Fi Sketches:
 
 ![First](https://drive.google.com/file/d/0B13odWYxpWwIdWR4c29WRnpXT3c/view?usp=sharing)
 ![Second](https://drive.google.com/file/d/0B13odWYxpWwIcmM2MjcxUGJhODQ/view?usp=sharing)
 
-Entry Interview Link: 
+## Entry Interview Link: 
 
 [Interview link](https://drive.google.com/file/d/0B13odWYxpWwIQld0TU1JeUpxS3M/view?usp=sharing)
 
-Expectations:
+## Expectations:
 The following points describe what our client expects from us, of how our software will operate and perform functions:
 •	Students should be able to register to the website, so that they have access to restricted areas.
 •	Instructors should be able to register to the website, so that they can manage recourses for their course.
