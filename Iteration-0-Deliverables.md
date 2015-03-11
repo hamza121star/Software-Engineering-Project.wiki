@@ -17,10 +17,15 @@ Wardah Riaz: 2016-10-0146
 ## Project:   Course Management System 
 As per instructions we have describes the report in the following way:
 1.	Our Client
+
 2.	The Problem
+
 3.	Scenarios
+
 4.	Low-fi Sketches
+
 5.      Entry Interview link
+
 6.	Set Expectations
 
 ## Our Client:
@@ -40,7 +45,7 @@ Before meeting our client at Rolustech, we prepared multiple 3x5 chits that were
 The format of our user story chits is given below:
 
 ## Story #	
-As A	<Actor/Persona>
+>As A	<Actor/Persona>
 I Want	<Action that should be performed>
 So That	<What is the expected benefit>
 Wireframe
@@ -48,7 +53,7 @@ You can add a wireframe for your story card here
 Criteria
 You can provide success and failure criteria here, if you decide to do card based story boards, this appears on the back of the card and can derive the test cases for this feature
 Priority	This is the priority for this feature
-Story Points	This is the estimate normally in Fibonacci size for this feature
+Story Points	This is the estimate normally in Fibonacci size for this feature>
 
 After the meeting, we were able to gather 7 user stories. These basic features will be our primary goal to be achieve in building the software.
 
