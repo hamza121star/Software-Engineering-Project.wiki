@@ -1,14 +1,13 @@
-Welcome to the Software-Engineering-Project wiki!
 
-Project Assignment 2
+# Project Assignment 2
 
 ## Group 11:
-Hamza Mahmood: 2016-10-0039
-Palwisha Naseer: 2016-10-0076
-Ramsha Khalil Rao: 2016-10-0138
-Raza Hussain: 2016-10-0251 
-Wardah Riaz: 2016-10-0146
-(Alphabetical Wise)
+> Hamza Mahmood: 2016-10-0039
+>Palwisha Naseer: 2016-10-0076
+>Ramsha Khalil Rao: 2016-10-0138
+>Raza Hussain: 2016-10-0251 
+>Wardah Riaz: 2016-10-0146
+>(Alphabetical Wise)
 
 ## Project:   Course Management System 
 As per instructions we have describes the report in the following way:
