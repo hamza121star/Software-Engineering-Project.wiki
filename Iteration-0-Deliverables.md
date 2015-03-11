@@ -19,7 +19,7 @@ As per instructions we have describes the report in the following way:
 
 1. Our Client
 2. The Problem
-3. Scenarios
+3. Scenarios/User Stories
 4. LowFi Sketches
 5. Entry Interview
 6. Set Expectations
@@ -33,7 +33,7 @@ From the interview we conducted, our client laid out the problem at hand and des
 
 “We want you to create a Course Management System for us that we can launch or sell further. We want a website that is a viable solution through the provision of a user friendly web/mobile application to assist both students and faculty in course discussions, evaluations and resource sharing.”
 
-## Scenarios:
+## Scenarios/User Stories:
 General User Story Format
 
 At the start of every sprint, the team sits together and picks stories based on the priority and availability and estimates them in a collaborative effort. 
@@ -175,6 +175,22 @@ Story #	007
 >* A new reply is added to the thread.
 >* User must be currently logged in to the system.
 >* Any one visiting the forum thread should be able to see this post
+
+User Story Links:
+[Participate in Panel Discussion](https://www.pivotaltracker.com/story/show/90095284)
+
+[Add a topic in Course Forum](https://www.pivotaltracker.com/story/show/90095024)
+
+[Add Course](https://www.pivotaltracker.com/story/show/90061168)
+
+[User Login](https://www.pivotaltracker.com/story/show/90060760)
+
+[Student Registration](https://www.pivotaltracker.com/story/show/89982696)
+
+[Registration for Faculty](https://www.pivotaltracker.com/story/show/89982782)
+
+[Add resources/Material](https://www.pivotaltracker.com/story/show/90123680)
+
 
 ## Low-Fi Sketches:
 
