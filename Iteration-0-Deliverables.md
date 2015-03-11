@@ -176,7 +176,8 @@ Story #	007
 >* User must be currently logged in to the system.
 >* Any one visiting the forum thread should be able to see this post
 
-User Story Links:
+**User Story Links**:
+
 [Participate in Panel Discussion](https://www.pivotaltracker.com/story/show/90095284)
 
 [Add a topic in Course Forum](https://www.pivotaltracker.com/story/show/90095024)
